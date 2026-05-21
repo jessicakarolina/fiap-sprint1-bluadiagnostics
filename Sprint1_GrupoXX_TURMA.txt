@@ -1,0 +1,25 @@
+Sprint1_GrupoXX_TURMA.txt
+=========================
+
+ATENÇÃO: Substitua as informações abaixo pelos dados reais do grupo antes de entregar.
+
+--- INTEGRANTES ---
+Nome Completo 1 - RM00001
+Nome Completo 2 - RM00002
+Nome Completo 3 - RM00003
+Nome Completo 4 - RM00004
+Nome Completo 5 - RM00005
+Nome Completo 6 - RM00006
+
+--- REPOSITÓRIO GITHUB ---
+https://github.com/SEU_USUARIO/bluadiagnostics-sprint1
+
+--- CHECKLIST DE ENTREGA ---
+[x] README.md com persona, stack, comparação de modelos, riscos e arquitetura
+[x] /docs/arquitetura.png
+[x] /prompts/system_prompt.md (5 seções: PAPEL, ESCOPO, RESTRIÇÕES, FORMATO_DE_SAIDA, ESCALADA_HUMANA)
+[x] /tools/tools_spec.json (3 tools com JSON Schema completo)
+[x] /evals/sprint1_eval_set.json (12 casos: happy_path, red_flag, jailbreak, out_of_scope)
+[x] /data/knowledge_base/ (5 documentos simulados)
+[x] /notebooks/sprint1_poc.ipynb (executável no Google Colab)
+[x] .gitignore configurado
